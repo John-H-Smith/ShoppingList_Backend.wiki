@@ -20,3 +20,17 @@ Body data type: `json`
 `email`: The user's email address  
 
 
+***
+
+## User login
+
+
+**Endpoint:** `/api/login`  
+**Login token required:** no
+**Method:** `POST`  
+**Returns:** Signed token for login and verification
+
+
+**Required body data:**  
+`uuid`: User's uuid (5 numbers) **or** `email`: The user's email address
+`password`: User's password (min length 6, min 1 number)
