@@ -6,6 +6,15 @@ Body data type: `json`
 
 ***
 
+# Models
+
+## User
+|column name | data type | min length | max length | unique | null allowed | default     | additionals | validation regex |
+|------------|-----------|------------|------------|--------|--------------|-------------|-------------|------------------|
+|username    | String    | 3          | 64         | true   | false        | not defined |             | `^.{3,}$`        |
+|email       | String    | 6          | 255        | false  | true         | NULL        |             | `^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$` |
+|password    | String    | 6          | 255        | false  | false        | not defined | min 1 number| `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$` |
+
 
 # User management
 
@@ -20,12 +29,12 @@ Body data type: `json`
 
 
 **Required body data:**  
-`name`: User's desired name (min length 3)  
-`password`: The desired password (min length 6, min 1 number [regex: `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$`])
+`name`: User's desired name  
+`password`: The desired password
 
 
 **Optional body data:**  
-`email`: The user's email address (regex: `^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$`)  
+`email`: The user's email address
 
 
 ***
@@ -41,4 +50,4 @@ Body data type: `json`
 
 **Required body data:**  
 `name`: User's unique name  
-`password`: User's password (min length 6, min 1 number [regex: `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$`])
+`password`: User's password
