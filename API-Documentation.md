@@ -40,5 +40,5 @@ Body data type: `json`
 
 
 **Required body data:**  
-`name`: User's unique name
+`name`: User's unique name  
 `password`: User's password (min length 6, min 1 number [regex: `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$`])
