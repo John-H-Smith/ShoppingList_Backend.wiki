@@ -21,11 +21,11 @@ Body data type: `json`
 
 **Required body data:**  
 `name`: User's desired name (min length 3)  
-`password`: The desired password (min length 6, min 1 number [regex: `/^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/`])
+`password`: The desired password (min length 6, min 1 number [regex: `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$`])
 
 
 **Optional body data:**  
-`email`: The user's email address  
+`email`: The user's email address (regex: `^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$`)  
 
 
 ***
@@ -40,5 +40,5 @@ Body data type: `json`
 
 
 **Required body data:**  
-`uuid`: User's uuid (5 numbers) **or** `email`: The user's email address  
-`password`: User's password (min length 6, min 1 number)
+`name`: User's unique name
+`password`: User's password (min length 6, min 1 number [regex: `^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$`])
