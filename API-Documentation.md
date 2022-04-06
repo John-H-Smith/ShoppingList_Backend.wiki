@@ -1,7 +1,15 @@
-Endpoint: `/api/`
+# General
+
+Endpoint: `/api/`  
 Body data type: `json`
 
+
+***
+
+
 # User management
+
+
 ## Register a new user
 
 
@@ -26,11 +34,11 @@ Body data type: `json`
 
 
 **Endpoint:** `/api/login`  
-**Login token required:** no
+**Login token required:** no  
 **Method:** `POST`  
 **Returns:** Signed token for login and verification
 
 
 **Required body data:**  
-`uuid`: User's uuid (5 numbers) **or** `email`: The user's email address
+`uuid`: User's uuid (5 numbers) **or** `email`: The user's email address  
 `password`: User's password (min length 6, min 1 number)
