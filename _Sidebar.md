@@ -3,4 +3,4 @@
 
 [Configuration](Configuration)
 
-[API Doc](API-Documentation)
+[API Documentation](API-Documentation)
