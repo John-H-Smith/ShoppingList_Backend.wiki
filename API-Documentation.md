@@ -28,7 +28,7 @@ Body data type: `json`
 
 
 **Required body data:**  
-`name`: User's desired name  
+`username`: User's desired name  
 `password`: The desired password
 
 
@@ -48,5 +48,5 @@ Body data type: `json`
 
 
 **Required body data:**  
-`name`: User's unique name  
+`username`: User's unique name  
 `password`: User's password
