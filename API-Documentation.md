@@ -13,6 +13,7 @@
 
 [List management](#list-management)  
 1. [List overview](#list-overview)  
+1. [List creation](#list-creation)  
 
 # Models<a name="models"></a>
 
@@ -94,7 +95,7 @@ For authentication, a cookie named `accessToken` has to be set with the token yo
 
 ***
 
-#  List management<a name="list-management"></a>
+##  List management<a name="list-management"></a>
 
 ### Overview of all lists<a name="list-overview"></a>
 Shows all lists the user is participating
@@ -116,3 +117,25 @@ Shows all lists the user is participating
 ]
 ```
 
+***
+
+### Creating a new list<a name="list-creation"></a>
+Creates a new shopping list with the user as owner
+
+**Endpoint:** `/api/shoppinglist`  
+**Login token required:** yes  
+**Method:** `POST`  
+**Returns:** *Status 201* if created successfully  
+**Required body data:**  
+`listname`: The list's name  
+
+**Optional body data:**  
+`alias`: The user's desired alias
+
+**Example:**  
+```
+{
+    "listname": "Test list 1",
+    "alias": "Testuser 1"
+}
+```
